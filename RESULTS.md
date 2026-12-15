@@ -9,32 +9,32 @@ All implementations use same bases types (string)
 ```
 
 sudoku.c : algo with strings (made by gemini3 from py version)
-  - c     : 1.605 seconds (29x, 1.045><2.045)
+  - c     : 1.653 seconds (30x, 1.045><2.045)
 
 sudoku.go : algo with strings
-  - go    : 10.601 seconds (29x, 8.290><15.669)
+  - go    : 11.943 seconds (30x, 8.290><15.669)
 
 sudoku.java : algo with strings
-  - java  : 21.385 seconds (15x, 14.131><28.564)
+  - java  : 23.151 seconds (16x, 14.131><28.564)
 
 sudoku.js : algo with strings
-  - node  : 29.393 seconds (3x, 15.317><29.563)
+  - node  : 28.392 seconds (4x, 15.317><29.563)
 
 sudoku.mojo : algo with strings (use python to read stdin)
   - mojo  : 22.424 seconds (284x, 12.199><24.433)
 
 sudoku.nim : algo with strings
-  - nim   : 23.224 seconds (352x, 12.302><34.250)
+  - nim   : 23.224 seconds (353x, 12.302><34.250)
 
 sudoku.php : algo with strings
-  - php   : 67.659 seconds (21x, 43.178><85.268)
+  - php   : 67.943 seconds (22x, 43.178><85.268)
 
 sudoku.py : algo with strings
-  - py3   : 62.793 seconds (29x, 43.665><88.211)
-  - pypy  : 18.774 seconds (736x, 9.966><36.082)
+  - py3   : 64.610 seconds (30x, 43.665><88.211)
+  - pypy  : 18.775 seconds (737x, 9.966><36.082)
 
 sudoku.rs : algo with Strings (as byte[])
-  - rust  : 4.489 seconds (10x, 3.049><4.808)
+  - rust  : 4.503 seconds (11x, 3.049><4.808)
 
 ```
 
@@ -45,32 +45,32 @@ It's the same algorithm, but use specialized weapons (types/apis) from the langu
 ```
 
 specialized/sudoku.c : algo OPTIMIZED (by copilot)
-  - c     : 0.107 seconds (29x, 0.092><0.140)
+  - c     : 0.111 seconds (30x, 0.092><0.140)
 
 specialized/sudoku.go : algo with arrays (optimized by copilot)
-  - go    : 1.976 seconds (29x, 1.421><2.542)
+  - go    : 2.030 seconds (30x, 1.421><2.542)
 
 specialized/sudoku.nim : algo with specialized types using bitsets (optimized by copilot)
-  - nim   : 1.093 seconds (352x, 0.661><1.287)
+  - nim   : 1.093 seconds (353x, 0.661><1.287)
 
 specialized/sudoku.py : algo with specialized types/logics (optimized by copilot)
-  - codon : 0.534 seconds (1x, 0.534><0.534)
-  - py3   : 12.146 seconds (29x, 8.309><16.451)
-  - pypy  : 1.111 seconds (352x, 0.572><1.393)
+  - codon : 0.709 seconds (2x, 0.534><0.884)
+  - py3   : 12.195 seconds (30x, 8.309><16.451)
+  - pypy  : 1.112 seconds (353x, 0.572><1.393)
 
 specialized/sudoku.rs : algo with specialized types
-  - rust  : 0.731 seconds (10x, 0.496><0.808)
+  - rust  : 0.740 seconds (11x, 0.496><0.808)
 
 specialized/sudoku2.go : from c to go (by gemini3)
-  - go    : 0.306 seconds (29x, 0.245><0.368)
+  - go    : 0.314 seconds (30x, 0.245><0.368)
 
 specialized/sudoku2.nim : from c to nim (by gemini3)
-  - nim   : 0.225 seconds (347x, 0.169><0.280)
+  - nim   : 0.225 seconds (348x, 0.169><0.280)
 
 specialized/sudoku2.py : conversion from C to py3 (by gemini3)
-  - codon : 0.592 seconds (1x, 0.592><0.592)
-  - py3   : 8.736 seconds (29x, 5.975><12.028)
-  - pypy  : 2.806 seconds (348x, 1.596><3.582)
+  - codon : 0.745 seconds (2x, 0.592><0.899)
+  - py3   : 9.080 seconds (30x, 5.975><12.028)
+  - pypy  : 2.806 seconds (349x, 1.596><3.582)
 
 ```
 ## Context
@@ -78,8 +78,8 @@ specialized/sudoku2.py : conversion from C to py3 (by gemini3)
 Here are informations about the host/computer, and languages/versions/cmdline used for tests:
 ```
 PLATFORM : /Linux-7.0.0-1020-azure-x86_64-with-glibc2.43 with 4 cpus
-CPUINFO  : AuthenticAMD "AMD EPYC 9V45 96-Core Processor" (5192.19 bogomips)
-MEMINFO  : 16366632 kB
+CPUINFO  : GenuineIntel "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz" (5586.87 bogomips)
+MEMINFO  : 16365608 kB
 
 c     : gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
         /usr/bin/gcc -O3 <file> -o ./sudoku && ./sudoku < grids.txt
